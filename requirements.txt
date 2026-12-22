@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+xgboost
+streamlit
+folium
+streamlit-folium
+shap
